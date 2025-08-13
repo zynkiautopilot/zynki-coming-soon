@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #F5F0ED 0%, #EDE5E0 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    position: relative;
+    z-index: 2;
+}
+
+.content {
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+    animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.logo-container {
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.logo {
+    width: 120px;
+    height: 120px;
+    position: relative;
+    animation: logoRotate 20s linear infinite;
+}
+
+@keyframes logoRotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.leaf {
+    position: absolute;
+    width: 24px;
+    height: 40px;
+    background: linear-gradient(135deg, #7A9B8E 0%, #6B8B7D 100%);
+    border-radius: 0 100% 0 100%;
+    transform-origin: center bottom;
+}
+
+.leaf-1 { top: 0; left: 50%; transform: translateX(-50%) rotate(0deg); }
+.leaf-2 { top: 15%; right: 15%; transform: rotate(45deg); }
+.leaf-3 { top: 50%; right: 0; transform: translateY(-50%) rotate(90deg); }
+.leaf-4 { bottom: 15%; right: 15%; transform: rotate(135deg); }
+.leaf-5 { bottom: 0; left: 50%; transform: translateX(-50%) rotate(180deg); }
+.leaf-6 { bottom: 15%; left: 15%; transform: rotate(225deg); }
+.leaf-7 { top: 50%; left: 0; transform: translateY(-50%) rotate(270deg); }
+.leaf-8 { top: 15%; left: 15%; transform: rotate(315deg); }
+
+.brand-name {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #4A5D56;
+    margin-bottom: 3rem;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+}
+
+.coming-soon {
+    margin-bottom: 3rem;
+}
+
+.coming-soon h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #6B7B74;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.01em;
+}
+
+.coming-soon p {
+    font-size: 1.25rem;
+    color: #8A9A93;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+    font-weight: 400;
+}
+
+.background-pattern {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.pattern-leaf {
+    position: absolute;
+    width: 60px;
+    height: 100px;
+    background: linear-gradient(135deg, rgba(122, 155, 142, 0.1) 0%, rgba(107, 139, 125, 0.05) 100%);
+    border-radius: 0 100% 0 100%;
+    animation: float 6s ease-in-out infinite;
+}
+
+.pattern-leaf-1 {
+    top: 10%;
+    left: 10%;
+    animation-delay: 0s;
+    transform: rotate(45deg);
+}
+
+.pattern-leaf-2 {
+    top: 20%;
+    right: 20%;
+    animation-delay: 1s;
+    transform: rotate(90deg);
+}
+
+.pattern-leaf-3 {
+    bottom: 30%;
+    left: 15%;
+    animation-delay: 2s;
+    transform: rotate(135deg);
+}
+
+.pattern-leaf-4 {
+    bottom: 10%;
+    right: 10%;
+    animation-delay: 3s;
+    transform: rotate(180deg);
+}
+
+.pattern-leaf-5 {
+    top: 50%;
+    left: 50%;
+    animation-delay: 4s;
+    transform: rotate(225deg);
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-20px) rotate(10deg);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+    
+    .brand-name {
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    .coming-soon h2 {
+        font-size: 2rem;
+    }
+    
+    .coming-soon p {
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .logo {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .leaf {
+        width: 20px;
+        height: 32px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-name {
+        font-size: 2rem;
+    }
+    
+    .coming-soon h2 {
+        font-size: 1.5rem;
+    }
+    
+    .coming-soon p {
+        font-size: 1rem;
+    }
+}
